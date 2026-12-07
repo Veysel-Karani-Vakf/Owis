@@ -24,6 +24,7 @@ import ScrollStack from '@/components/effects/ScrollStack';
 import ParticipationCTA from '@/components/sections/ParticipationCTA';
 import WaqfIdentityTabs, { type IdentityTab } from '@/components/sections/WaqfIdentityTabs';
 import WaqfMethodologyTimeline from '@/components/sections/WaqfMethodologyTimeline';
+import WaqfPresentationShowcase from '@/components/sections/WaqfPresentationShowcase';
 import { getAboutContent } from '@/data/about';
 import { useI18n } from '@/i18n/useI18n';
 import { resolveIcon } from '@/lib/icons';
@@ -323,6 +324,10 @@ export default function WaqfAboutPage() {
                   );
                 })}
               </div>
+            </FadeContent>
+
+            <FadeContent {...sectionReveal} delay={60} className="mt-10 md:mt-14">
+              <WaqfPresentationShowcase />
             </FadeContent>
           </div>
         </section>
